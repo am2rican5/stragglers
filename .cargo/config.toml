@@ -1,0 +1,4 @@
+# The feature `tokio` uses task hooks and spawn locations, which are unstable in tokio 1.x.
+[build]
+rustflags = ["--cfg", "tokio_unstable"]
+rustdocflags = ["--cfg", "tokio_unstable"]
